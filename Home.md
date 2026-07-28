@@ -2,12 +2,18 @@ Welcome to the diy-controller wiki!
 
 Supported Titles:
 
-- [ ] DiRT Rally
+- [ ] DiRT Rally (may be ok)
 - [x] DiRT Rally 2.0
 - [x] EA Sports WRC
-- [ ] Assetto Corsa
+- [ ] V-Rally 4 (may be ok)
+- [ ] WRC 9 (may be ok)
+- [ ] WRC 10 (may be ok)
+- [x] WRC Generations
+- [ ] Assetto Corsa (may be ok)
 - [x] Assetto Corsa Competizione
 - [x] Assetto Corsa Rally
 - [x] F1 2022
-- [ ] F1 2023
-- [ ] F1 2024
+- [ ] F1 2023 (may be ok)
+- [ ] F1 2024 (may be ok)
+- [ ] KartKraft
+- [ ] Euro Track Simulator 2
