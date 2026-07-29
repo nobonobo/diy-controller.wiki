@@ -12,6 +12,7 @@ Supported Titles:
 - [x] Assetto Corsa
 - [x] Assetto Corsa Competizione
 - [x] Assetto Corsa Rally
+- [x] rFactor2
 - [x] F1 2022
 - [ ] F1 2023 (may be ok)
 - [ ] F1 2024 (may be ok)
@@ -22,6 +23,4 @@ Supported Titles:
 
 ## NG Titles
 
-### rFactor2
 
-- rFactor2は「Multi-axis Controller (0x08)」を期待しているという報告があり、ジョイスティック扱いだとFFB対象外になるケースがあります。
