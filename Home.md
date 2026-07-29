@@ -15,5 +15,6 @@ Supported Titles:
 - [x] F1 2022
 - [ ] F1 2023 (may be ok)
 - [ ] F1 2024 (may be ok)
+- [ ] F1 2025/26 (may be ok)
 - [ ] KartKraft
 - [ ] Euro Track Simulator 2
