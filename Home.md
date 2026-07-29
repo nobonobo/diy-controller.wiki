@@ -18,3 +18,10 @@ Supported Titles:
 - [ ] F1 2025/26 (may be ok)
 - [ ] KartKraft
 - [ ] Euro Track Simulator 2
+
+
+## NG Titles
+
+### rFactor2
+
+- rFactor2は「Multi-axis Controller (0x08)」を期待しているという報告があり、ジョイスティック扱いだとFFB対象外になるケースがあります。
