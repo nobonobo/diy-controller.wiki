@@ -6,7 +6,7 @@ Supported Titles:
 - [x] DiRT Rally 2.0
 - [x] EA Sports WRC
 - [ ] V-Rally 4 (may be ok)
-- [ ] WRC 9 (may be ok)
+- [x] WRC 9 (may be ok)
 - [ ] WRC 10 (may be ok)
 - [x] WRC Generations
 - [ ] Assetto Corsa (may be ok)
