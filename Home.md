@@ -29,4 +29,27 @@ Welcome to the diy-controller wiki!
 
 ## NG Titles
 
-
+### Automobilista2
+```
+Rx: 0c04
+Rx: 0c03
+Rx: 0dff
+Rx: 0c02
+Rx: 0c04
+Rx: 0c04
+Rx: 0c03
+Rx: 0dff
+Rx: 0c04
+Rx: 0c04
+Rx: 0c03
+Rx: 0dff
+Rx: 0c02
+Rx: 0c04
+Rx: 0c04
+Rx: 0c03
+Rx: 0dff
+Rx: 0c04
+Rx: 0dff
+Rx: 0c04
+で以後パケットが来ない。
+```
