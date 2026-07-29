@@ -9,7 +9,7 @@ Supported Titles:
 - [x] WRC 9 (may be ok)
 - [ ] WRC 10 (may be ok)
 - [x] WRC Generations
-- [ ] Assetto Corsa (may be ok)
+- [x] Assetto Corsa
 - [x] Assetto Corsa Competizione
 - [x] Assetto Corsa Rally
 - [x] F1 2022
