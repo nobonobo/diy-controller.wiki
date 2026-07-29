@@ -1,6 +1,6 @@
 Welcome to the diy-controller wiki!
 
-Supported Titles:
+## Supported Titles
 
 - [ ] DiRT Rally (may be ok)
 - [x] DiRT Rally 2.0
@@ -17,8 +17,14 @@ Supported Titles:
 - [ ] F1 2023 (may be ok)
 - [ ] F1 2024 (may be ok)
 - [ ] F1 2025/26 (may be ok)
+
+## Untested Titles
+
 - [ ] KartKraft
 - [ ] Euro Track Simulator 2
+- [ ] Automobilista2
+- [ ] Forza Horizon 4/5/6
+
 
 
 ## NG Titles
