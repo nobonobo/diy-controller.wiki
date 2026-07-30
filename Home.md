@@ -22,7 +22,6 @@ Welcome to the diy-controller wiki!
 
 - [ ] KartKraft
 - [ ] Euro Track Simulator 2
-- [ ] Automobilista2
 - [ ] Forza Horizon 4/5/6
 
 
