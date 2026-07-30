@@ -31,26 +31,18 @@ Welcome to the diy-controller wiki!
 
 ### Automobilista2
 ```
-Rx: 0c04
-Rx: 0c03
-Rx: 0dff
-Rx: 0c02
-Rx: 0c04
-Rx: 0c04
-Rx: 0c03
-Rx: 0dff
-Rx: 0c04
-Rx: 0c04
-Rx: 0c03
-Rx: 0dff
-Rx: 0c02
-Rx: 0c04
-Rx: 0c04
-Rx: 0c03
-Rx: 0dff
-Rx: 0c04
-Rx: 0dff
-Rx: 0c04
+Setup: tp:161　rq:1　id:2　wv:0x7　ln:5
+Rx:0c04
+Rx:0c03
+Rx:0dff
+Rx:0c02
+Rx:0c04
+Rx:0c04
+Rx:0c03
+Rx:0dff
+Rx:0c04
+Rx:0dff
+Rx:0c04
 ```
 で以後パケットが来ない。
 - PIDとしての認識はある
