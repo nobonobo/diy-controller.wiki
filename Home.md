@@ -26,9 +26,15 @@ Welcome to the diy-controller wiki!
 
 
 
-## NG Titles
+## rFactor2
 
-### Automobilista2
+- Sine振動のオフセットで振動を表現するというレアケース
+- SineのPeriodic設定はゼロ設定という・・・
+- オフセットを計算式の別項に移動することで対応
+  - 旧： Gain × (WaveGen + Offset)
+  - 現： Gain × WaveGen + Offset
+
+## Automobilista2
 ```
 Setup: tp:161　rq:1　id:2　wv:0x7　ln:5
 Rx:0c04
