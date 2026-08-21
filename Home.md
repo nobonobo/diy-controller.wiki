@@ -24,7 +24,10 @@ Welcome to the diy-controller wiki!
 - [ ] Euro Track Simulator 2
 - [ ] Forza Horizon 4/5/6
 
+## Unsupported Titles
 
+- Automobilista2
+- RaceRoom
 
 ## rFactor2
 
@@ -52,3 +55,8 @@ Rx:0c04
 で以後パケットが来ない。
 - PIDとしての認識はある
 - 動作対象デバイスとしてはあきらめた？
+
+# RaceRoom
+
+- Key Binding 設定に反応が無い（認識はあるが、読み取っていない？）
+- 一般Joystickなどのバインディングをもとに設定ファイルを自作する必要がある？
