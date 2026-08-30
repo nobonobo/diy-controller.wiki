@@ -17,11 +17,11 @@ Welcome to the diy-controller wiki!
 - [ ] F1 2023 (may be ok)
 - [ ] F1 2024 (may be ok)
 - [ ] F1 2025/26 (may be ok)
+- [x] Euro Track Simulator 2
 
 ## Untested Titles
 
 - [ ] KartKraft
-- [ ] Euro Track Simulator 2
 - [ ] Forza Horizon 4/5/6
 
 ## Unsupported Titles
@@ -60,3 +60,9 @@ Rx:0c04
 
 - Key Binding 設定に反応が無い（認識はあるが、読み取っていない？）
 - 一般Joystickなどのバインディングをもとに設定ファイルを自作する必要がある？
+
+# Euro Track Simulator 2
+
+- 割り当てがゲーム内UIで失敗した
+- 設定ファイル編集でFIXした（RX->Xに書き換え）
+- 複合的に変化する入力のどれに反応するのかは実装次第っぽい
