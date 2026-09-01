@@ -12,6 +12,7 @@ Welcome to the diy-controller wiki!
 - [x] Assetto Corsa
 - [x] Assetto Corsa Competizione
 - [x] Assetto Corsa Rally
+- [x] Assetto Corsa Evo
 - [x] rFactor2
 - [x] F1 2022
 - [ ] F1 2023 (may be ok)
