@@ -19,6 +19,7 @@ Welcome to the diy-controller wiki!
 - [ ] F1 2024 (may be ok)
 - [ ] F1 2025/26 (may be ok)
 - [x] Euro Track Simulator 2
+- [x] Rush Rally 3 (demo)
 
 ## Untested Titles
 
