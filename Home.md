@@ -25,6 +25,7 @@ Welcome to the diy-controller wiki!
 
 - [ ] KartKraft
 - [ ] Forza Horizon 4/5/6
+- [ ] The Crew Mortorfest
 
 ## Unsupported Titles
 
