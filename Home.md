@@ -25,12 +25,12 @@ Welcome to the diy-controller wiki!
 
 - [ ] KartKraft
 - [ ] Forza Horizon 4/5/6
-- [ ] The Crew Mortorfest
 
 ## Unsupported Titles
 
 - Automobilista2
 - RaceRoom
+- The Crew Mortorfest
 
 ## rFactor2
 
@@ -75,3 +75,9 @@ Rx:0c04
 - 割り当て困難
 - 割り当て時、多くの操作値をニュートラルないしゼロにする必要あり
 - あと複数デバイスを同時に利用はできない
+
+# The Crew Mortorfest
+
+- ファームウェアがクラッシュしている
+- ファームに潜在バグがありそう
+- 今までと違うコマンドが来てそう
