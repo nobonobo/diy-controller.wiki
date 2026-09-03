@@ -7,7 +7,7 @@ Welcome to the diy-controller wiki!
 - [x] EA Sports WRC
 - [ ] V-Rally 4 (may be ok)
 - [x] WRC 9
-- [ ] WRC 10 (may be ok)
+- [x] WRC 10
 - [x] WRC Generations
 - [x] Assetto Corsa
 - [x] Assetto Corsa Competizione
@@ -20,10 +20,10 @@ Welcome to the diy-controller wiki!
 - [ ] F1 2025/26 (may be ok)
 - [x] Euro Track Simulator 2
 - [x] Rush Rally 3 (demo)
+- [x] KartKraft
 
 ## Untested Titles
 
-- [ ] KartKraft
 - [ ] Forza Horizon 4/5/6
 
 ## Unsupported Titles
