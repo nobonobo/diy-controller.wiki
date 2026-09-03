@@ -5,7 +5,7 @@ Welcome to the diy-controller wiki!
 - [ ] DiRT Rally (may be ok)
 - [x] DiRT Rally 2.0
 - [x] EA Sports WRC
-- [ ] V-Rally 4 (may be ok)
+- [x] V-Rally 4
 - [x] WRC 9
 - [x] WRC 10
 - [x] WRC Generations
