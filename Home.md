@@ -21,6 +21,7 @@ Welcome to the diy-controller wiki!
 - [x] Euro Track Simulator 2
 - [x] Rush Rally 3 (demo)
 - [x] KartKraft
+- [x] GRID Legends
 
 ## Untested Titles
 
