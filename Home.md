@@ -22,6 +22,7 @@ Welcome to the diy-controller wiki!
 - [x] Rush Rally 3 (demo)
 - [x] KartKraft
 - [x] GRID Legends
+- [x] BeamNG.drive
 
 ## Untested Titles
 
